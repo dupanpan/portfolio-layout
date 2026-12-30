@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans:
+    "Manrope", "Inter", "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-hand: "Caveat", "Segoe Script", cursive;
+
+  --color-canvas: #ffffff;
+  --color-subtle: #fafaf8;
+  --color-ink: #191716;
+  --color-button: #1b1b1b;
+  --color-body: #5e6461;
+  --color-muted: #8a8f8b;
+  --color-line: #eaeae6;
+  --color-line-strong: #d8d8d2;
+  --color-mint: #e4ffdc;
+  --color-mint-ink: #315f3a;
+  --color-mint-dot: #69c97a;
+  --color-badge-blue-bg: #eaf3fb;
+  --color-badge-blue-ink: #3f73b8;
+  --color-badge-blue-mark: #5a9ae6;
+  --color-badge-green-bg: #e9f5e6;
+  --color-badge-green-ink: #4e7f47;
+  --color-badge-green-mark: #6ca35a;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-canvas);
+  }
+
+  body {
+    margin: 0;
+    overflow-x: hidden;
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  :where(a, button):focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 3px;
+  }
+
+  [id] {
+    scroll-margin-top: 112px;
+  }
+}
+
+@layer components {
+  .container-page {
+    width: min(920px, calc(100% - 48px));
+    margin-inline: auto;
+  }
+
+  .skip-link {
+    position: absolute;
+    top: -100px;
+    left: 16px;
+    z-index: 50;
+    padding: 10px 16px;
+    border-radius: 999px;
+    background-color: var(--color-button);
+    color: var(--color-canvas);
+    font-size: 14px;
+    font-weight: 600;
+  }
+
+  .skip-link:focus {
+    top: 16px;
+  }
+
+  .showcase-card {
+    position: absolute;
+    aspect-ratio: 119 / 100;
+    padding: 12px;
+    border: 1px solid var(--color-line);
+    border-radius: 20px;
+    background-color: var(--color-canvas);
+  }
+
+  .showcase-card--center {
+    top: 0;
+    left: 50%;
+    z-index: 10;
+    width: 720px;
+    transform: translateX(-50%);
+  }
+
+  .showcase-card--left {
+    top: 76px;
+    right: calc(50% + 450px);
+    width: 540px;
+    opacity: 0.7;
+  }
+
+  .showcase-card--right {
+    top: 76px;
+    left: calc(50% + 450px);
+    width: 540px;
+    opacity: 0.7;
+  }
+}
