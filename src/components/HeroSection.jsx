@@ -8,24 +8,17 @@ export default function HeroSection() {
       aria-labelledby="hero-title"
       className="container-page pt-16"
     >
-      <div
-        role="img"
-        aria-label={hero.avatarPlaceholder}
-        className="flex size-[88px] items-center justify-center rounded-full border border-line bg-subtle"
-      >
-        <span
-          aria-hidden="true"
-          className="text-center text-[10px] font-semibold uppercase leading-[1.35] tracking-[0.12em] text-muted"
-        >
-          Portrait
-          <br />
-          placeholder
-        </span>
-      </div>
+      <img
+        src={hero.avatarSrc}
+        alt={hero.avatarAlt}
+        width="88"
+        height="88"
+        className="size-[88px] rounded-full border border-line bg-subtle object-cover object-[center_32%]"
+      />
 
       <h1
         id="hero-title"
-        className="mt-6 text-[72px] font-extrabold leading-[1.05] tracking-[-0.035em] text-ink"
+        className="mt-6 text-[34px] font-extrabold leading-[1.05] tracking-[-0.035em] text-ink md:text-[56px] lg:text-[64px] xl:text-[72px]"
       >
         <span className="block whitespace-nowrap">{hero.headlineTop}</span>
         <span className="mt-1 flex items-center whitespace-nowrap">
@@ -40,11 +33,11 @@ export default function HeroSection() {
         </span>
       </h1>
 
-      <p className="mt-6 max-w-[600px] text-[18px] font-normal leading-[1.7] text-body">
+      <p className="mt-6 max-w-[680px] text-pretty text-[16px] font-normal leading-[1.7] text-body md:text-[18px]">
         {hero.lead}
       </p>
 
-      <div className="mt-8 flex items-center gap-4">
+      <div className="mt-8 flex flex-wrap items-center gap-4">
         <a
           href={hero.primaryCta.href}
           className="inline-flex h-[52px] items-center justify-center rounded-full bg-button px-6 text-[14px] font-semibold leading-[1.2] text-white"

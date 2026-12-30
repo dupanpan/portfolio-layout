@@ -10,7 +10,7 @@ export default function Services() {
     >
       <SectionHeading id="services-title">{services.heading}</SectionHeading>
 
-      <div className="mt-8 grid grid-cols-2 gap-6">
+      <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2">
         {services.items.map((item) => (
           <article
             key={item.number}
@@ -22,9 +22,11 @@ export default function Services() {
             <h3 className="mt-4 text-[20px] font-semibold leading-[1.35] tracking-[-0.015em] text-ink">
               {item.title}
             </h3>
-            <p className="mt-3 text-base font-normal leading-[1.7] text-body">
-              {item.description}
-            </p>
+            {item.description ? (
+              <p className="mt-3 text-base font-normal leading-[1.7] text-body">
+                {item.description}
+              </p>
+            ) : null}
           </article>
         ))}
       </div>

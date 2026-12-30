@@ -14,7 +14,7 @@ export default function ContactSection() {
         {contact.copy}
       </p>
 
-      <div className="mt-8 flex items-center gap-4">
+      <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-4">
         <a
           href={`mailto:${contact.email}`}
           className="inline-flex h-[52px] items-center justify-center rounded-full bg-button px-6 text-[14px] font-semibold leading-[1.2] text-white"
@@ -26,6 +26,13 @@ export default function ContactSection() {
           className="text-[14px] font-medium leading-[1.2] text-body underline decoration-line-strong underline-offset-4"
         >
           {contact.email}
+        </a>
+        <a
+          href={contact.resumeUrl}
+          download="濮丹骐-简历.pdf"
+          className="text-[14px] font-medium leading-[1.2] text-body underline decoration-line-strong underline-offset-4"
+        >
+          {contact.resumeLabel}
         </a>
       </div>
     </section>

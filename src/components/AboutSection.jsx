@@ -10,7 +10,7 @@ export default function AboutSection() {
     >
       <SectionHeading id="about-title">About</SectionHeading>
 
-      <p className="mt-6 max-w-[680px] text-base font-normal leading-[1.7] text-body">
+      <p className="mt-6 max-w-[700px] text-pretty text-base font-normal leading-[1.7] text-body">
         {about.paragraph.map((segment, index) =>
           segment.underline ? (
             <span
@@ -25,36 +25,38 @@ export default function AboutSection() {
         )}
       </p>
 
-      <div className="relative mx-auto mt-16 h-[470px] w-[540px]">
-        {about.polaroids.map((polaroid) => (
-          <figure
-            key={polaroid.id}
-            style={{ transform: `rotate(${polaroid.rotation}deg)` }}
-            className={`absolute w-[280px] rounded-[4px] border border-line bg-canvas p-3 pb-16 ${
-              polaroid.layer === 'back'
-                ? 'left-2 top-2 z-10'
-                : 'bottom-0 right-0 z-20'
-            }`}
-          >
-            <div
-              role="img"
-              aria-label={polaroid.description}
-              className="flex h-[280px] items-center justify-center bg-subtle px-6 text-center"
+      <div className="relative mx-auto mt-16 h-[240px] w-full max-w-[540px] sm:h-[470px]">
+        <div className="absolute left-1/2 top-0 h-[470px] w-[540px] origin-top -translate-x-1/2 scale-50 sm:static sm:h-[470px] sm:w-[540px] sm:translate-x-0 sm:scale-100">
+          {about.polaroids.map((polaroid) => (
+            <figure
+              key={polaroid.id}
+              style={{ transform: `rotate(${polaroid.rotation}deg)` }}
+              className={`absolute w-[280px] rounded-[4px] border border-line bg-canvas p-3 pb-16 ${
+                polaroid.layer === 'back'
+                  ? 'left-2 top-2 z-10'
+                  : 'bottom-0 right-0 z-20'
+              }`}
             >
-              <span
-                aria-hidden="true"
-                className="text-[10px] font-semibold uppercase leading-[1.35] tracking-[0.12em] text-muted"
+              <div
+                role="img"
+                aria-label={polaroid.description}
+                className="flex h-[280px] items-center justify-center bg-subtle px-6 text-center"
               >
-                Photo
-                <br />
-                placeholder
-              </span>
-            </div>
-            <figcaption className="absolute inset-x-4 bottom-4 text-left font-hand text-[18px] leading-[1.2] text-ink">
-              {polaroid.caption}
-            </figcaption>
-          </figure>
-        ))}
+                <span
+                  aria-hidden="true"
+                  className="text-[10px] font-semibold uppercase leading-[1.35] tracking-[0.12em] text-muted"
+                >
+                  Photo
+                  <br />
+                  placeholder
+                </span>
+              </div>
+              <figcaption className="absolute inset-x-4 bottom-4 text-left font-hand text-[18px] leading-[1.2] text-ink">
+                {polaroid.caption}
+              </figcaption>
+            </figure>
+          ))}
+        </div>
       </div>
     </section>
   )

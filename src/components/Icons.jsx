@@ -69,6 +69,46 @@ export function SparkIcon({ className = 'size-5' }) {
   )
 }
 
+export function ArrowUpRight({ className = 'size-4' }) {
+  return (
+    <OutlineIcon className={className}>
+      <path d="M7 17 17 7" />
+      <path d="M7 7h10v10" />
+    </OutlineIcon>
+  )
+}
+
+export function PlayIcon({ className = 'size-4' }) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      className={className}
+      aria-hidden="true"
+      focusable="false"
+    >
+      <path d="m8 5 11 7-11 7V5Z" />
+    </svg>
+  )
+}
+
+export function ChevronDown({ className = 'size-4' }) {
+  return (
+    <OutlineIcon className={className}>
+      <path d="m6 9 6 6 6-6" />
+    </OutlineIcon>
+  )
+}
+
+export function CloseIcon({ className = 'size-5' }) {
+  return (
+    <OutlineIcon className={className}>
+      <path d="M6 6l12 12" />
+      <path d="M18 6 6 18" />
+    </OutlineIcon>
+  )
+}
+
 export function BadgeMark({ tone, className = 'size-3.5' }) {
   if (tone === 'blue') {
     return (
