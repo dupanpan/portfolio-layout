@@ -80,14 +80,16 @@ export const about = {
     {
       id: 'polaroid-moments',
       caption: 'Small moments, kept close.',
-      description: 'Polaroid placeholder — teal vintage car interior',
+      image: './media/about/danqi-1.jpg',
+      alt: '濮丹骐在室外低头看手机',
       rotation: -8,
       layer: 'back',
     },
     {
       id: 'polaroid-light',
       caption: 'Chase the light.',
-      description: 'Polaroid placeholder — mountain lake at dusk',
+      image: './media/about/danqi-2.jpg',
+      alt: '濮丹骐坐在桌边低头看手机',
       rotation: 7,
       layer: 'front',
     },

@@ -37,19 +37,16 @@ export default function AboutSection() {
                   : 'bottom-0 right-0 z-20'
               }`}
             >
-              <div
-                role="img"
-                aria-label={polaroid.description}
-                className="flex h-[280px] items-center justify-center bg-subtle px-6 text-center"
-              >
-                <span
-                  aria-hidden="true"
-                  className="text-[10px] font-semibold uppercase leading-[1.35] tracking-[0.12em] text-muted"
-                >
-                  Photo
-                  <br />
-                  placeholder
-                </span>
+              <div className="h-[280px] overflow-hidden bg-subtle">
+                <img
+                  src={polaroid.image}
+                  alt={polaroid.alt}
+                  width="720"
+                  height="720"
+                  loading="lazy"
+                  decoding="async"
+                  className="h-full w-full object-cover"
+                />
               </div>
               <figcaption className="absolute inset-x-4 bottom-4 text-left font-hand text-[18px] leading-[1.2] text-ink">
                 {polaroid.caption}
