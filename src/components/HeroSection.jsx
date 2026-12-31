@@ -18,10 +18,10 @@ export default function HeroSection() {
 
       <h1
         id="hero-title"
-        className="mt-6 text-[34px] font-extrabold leading-[1.05] tracking-[-0.035em] text-ink md:text-[56px] lg:text-[64px] xl:text-[72px]"
+        className="mt-6 text-[32px] font-extrabold leading-[1.05] tracking-[-0.035em] text-ink md:text-[54px] lg:text-[62px] xl:text-[70px]"
       >
         <span className="block whitespace-nowrap">{hero.headlineTop}</span>
-        <span className="mt-1 flex items-center whitespace-nowrap">
+        <span className="mt-3 flex items-center whitespace-nowrap">
           <span>{hero.headlineRolePrefix}</span>
           <span
             aria-hidden="true"

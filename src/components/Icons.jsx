@@ -92,10 +92,41 @@ export function PlayIcon({ className = 'size-4' }) {
   )
 }
 
+export function PauseIcon({ className = 'size-4' }) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      className={className}
+      aria-hidden="true"
+      focusable="false"
+    >
+      <rect x="6.5" y="5" width="3.5" height="14" rx="1" />
+      <rect x="14" y="5" width="3.5" height="14" rx="1" />
+    </svg>
+  )
+}
+
 export function ChevronDown({ className = 'size-4' }) {
   return (
     <OutlineIcon className={className}>
       <path d="m6 9 6 6 6-6" />
+    </OutlineIcon>
+  )
+}
+
+export function ChevronLeft({ className = 'size-4' }) {
+  return (
+    <OutlineIcon className={className}>
+      <path d="m15 6-6 6 6 6" />
+    </OutlineIcon>
+  )
+}
+
+export function ChevronRight({ className = 'size-4' }) {
+  return (
+    <OutlineIcon className={className}>
+      <path d="m9 6 6 6-6 6" />
     </OutlineIcon>
   )
 }

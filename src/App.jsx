@@ -6,7 +6,6 @@ import EducationSection from './components/EducationSection'
 import HeroSection from './components/HeroSection'
 import ProjectShowcase from './components/ProjectShowcase'
 import SectionDivider from './components/SectionDivider'
-import Services from './components/Services'
 import SiteFooter from './components/SiteFooter'
 import SiteHeader from './components/SiteHeader'
 import VideoDialog from './components/VideoDialog'
@@ -25,12 +24,14 @@ export default function App() {
 
       <main id="main-content" tabIndex={-1} className="outline-none">
         <HeroSection />
-        <ProjectShowcase onPlay={setActiveVideo} />
+        <ProjectShowcase
+          isPaused={activeVideo !== null}
+          onPlay={setActiveVideo}
+        />
         <AboutSection />
         <SectionDivider />
         <WorkExperience />
         <CaseStudies onPlay={setActiveVideo} />
-        <Services />
         <EducationSection />
         <ContactSection />
       </main>

@@ -196,7 +196,7 @@ export const caseStudies = {
   ],
 }
 
-export const services = {
+export const skills = {
   heading: 'Skills',
   items: [
     { number: '01', title: '剪映' },
