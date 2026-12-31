@@ -23,6 +23,18 @@
   --color-badge-green-bg: #e9f5e6;
   --color-badge-green-ink: #4e7f47;
   --color-badge-green-mark: #6ca35a;
+  --color-skill-mint-bg: #ecf8e6;
+  --color-skill-mint-border: #d3e9cb;
+  --color-skill-mint-ink: #315f3a;
+  --color-skill-blue-bg: #ebf4fb;
+  --color-skill-blue-border: #d4e4f3;
+  --color-skill-blue-ink: #356095;
+  --color-skill-violet-bg: #f2eefb;
+  --color-skill-violet-border: #e0d8f0;
+  --color-skill-violet-ink: #5f4a92;
+  --color-skill-sand-bg: #faf1e8;
+  --color-skill-sand-border: #eeddce;
+  --color-skill-sand-ink: #885737;
 }
 
 @layer base {

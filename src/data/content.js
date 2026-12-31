@@ -213,10 +213,10 @@ export const caseStudies = {
 export const skills = {
   heading: 'Skills',
   items: [
-    { number: '01', title: '剪映' },
-    { number: '02', title: 'AxureRP' },
-    { number: '03', title: 'Davinci' },
-    { number: '04', title: '3D打印' },
+    { number: '01', title: '剪映', tone: 'mint' },
+    { number: '02', title: 'AxureRP', tone: 'blue' },
+    { number: '03', title: 'Davinci', tone: 'violet' },
+    { number: '04', title: '3D打印', tone: 'sand' },
   ],
 }
 
