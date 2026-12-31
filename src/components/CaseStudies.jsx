@@ -19,7 +19,7 @@ export default function CaseStudies() {
             key={item.id}
             className="rounded-[20px] border border-line bg-canvas p-3"
           >
-            <div className="relative aspect-[3/4] overflow-hidden rounded-[14px] bg-subtle">
+            <div className="relative aspect-[16/10] overflow-hidden rounded-[14px] bg-subtle">
               <img
                 src={item.image}
                 alt={item.imageAlt}
