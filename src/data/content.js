@@ -169,26 +169,41 @@ export const caseStudies = {
   items: [
     {
       id: 'douyin-account',
-      category: '账号运营 · 抖音',
+      platform: '抖音',
+      category: '账号运营',
       title: '杭州第三空间',
-      summary: '抖音账号展示：粉丝 1.5 万、获赞 6.6 万。',
+      summary: '专注电脑避坑与小白科普的抖音账号。',
+      stats: [
+        { label: '粉丝', value: '1.5万' },
+        { label: '获赞', value: '6.6万' },
+      ],
       image: './media/works/account-douyin-hangzhou-space.jpg',
       imageAlt: '抖音账号“杭州第三空间”的主页截图，显示粉丝 1.5 万、获赞 6.6 万',
     },
     {
       id: 'douyin-enterprise-account',
-      category: '账号运营 · 抖音企业店',
+      platform: '抖音企业店',
+      category: '账号运营',
       title: '杭州瀚海光年科技有限公司企业店',
-      summary: '抖音企业店账号展示：粉丝 3484、获赞 1.6 万。',
+      summary: '瀚铠官方授权专卖店，主营显卡、整机及内存硬盘。',
+      stats: [
+        { label: '粉丝', value: '3484' },
+        { label: '获赞', value: '1.6万' },
+      ],
       image: './media/works/account-douyin-hanhai-enterprise-store.jpg',
       imageAlt:
         '抖音账号“杭州瀚海光年科技有限公司企业店”的主页截图，显示粉丝 3484、获赞 1.6 万',
     },
     {
       id: 'xiaohongshu-account',
-      category: '账号运营 · 小红书',
+      platform: '小红书',
+      category: '账号运营',
       title: '杭州第三空间',
-      summary: '小红书账号展示：粉丝 727、获赞与收藏 1.1 万。',
+      summary: '专注电脑避坑与小白科普的小红书账号。',
+      stats: [
+        { label: '粉丝', value: '727' },
+        { label: '获赞与收藏', value: '1.1万' },
+      ],
       image: './media/works/account-xiaohongshu-hangzhou-space.jpg',
       imageAlt: '小红书账号“杭州第三空间”的主页截图，显示粉丝 727、获赞与收藏 1.1 万',
     },
