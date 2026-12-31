@@ -10,9 +10,11 @@ import SiteFooter from './components/SiteFooter'
 import SiteHeader from './components/SiteHeader'
 import VideoDialog from './components/VideoDialog'
 import WorkExperience from './components/WorkExperience'
+import useRevealOnScroll from './hooks/useRevealOnScroll'
 
 export default function App() {
   const [activeVideo, setActiveVideo] = useState(null)
+  useRevealOnScroll()
 
   return (
     <>

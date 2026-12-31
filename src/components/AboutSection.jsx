@@ -6,6 +6,7 @@ export default function AboutSection() {
     <section
       id="about"
       aria-labelledby="about-title"
+      data-reveal
       className="container-page mt-[144px]"
     >
       <SectionHeading id="about-title">About</SectionHeading>

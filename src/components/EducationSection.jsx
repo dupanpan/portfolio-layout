@@ -6,6 +6,7 @@ export default function EducationSection() {
     <section
       id="education"
       aria-labelledby="education-title"
+      data-reveal
       className="container-page mt-[144px]"
     >
       <SectionHeading id="education-title">{education.heading}</SectionHeading>

@@ -7,6 +7,7 @@ export default function CaseStudies({ onPlay }) {
     <section
       id="case-studies"
       aria-labelledby="case-studies-title"
+      data-reveal
       className="container-page mt-[144px]"
     >
       <SectionHeading id="case-studies-title">
@@ -42,11 +43,11 @@ export default function CaseStudies({ onPlay }) {
                     type="button"
                     onClick={() => onPlay(item.video)}
                     aria-label={`播放${item.video.title}`}
-                    className="absolute inset-0 flex items-center justify-center"
+                    className="case-video-button absolute inset-0 flex items-center justify-center"
                   >
                     <span
                       aria-hidden="true"
-                      className="inline-flex size-14 items-center justify-center rounded-full bg-canvas/95 text-ink shadow-[0_14px_40px_rgba(25,23,22,0.18)]"
+                      className="case-video-play inline-flex size-14 items-center justify-center rounded-full bg-canvas/95 text-ink shadow-[0_14px_40px_rgba(25,23,22,0.18)]"
                     >
                       <PlayIcon className="size-5 translate-x-[1px]" />
                     </span>

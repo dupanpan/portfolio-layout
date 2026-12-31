@@ -28,6 +28,7 @@ export default function WorkExperience() {
     <section
       id="experience"
       aria-labelledby="experience-title"
+      data-reveal
       className="container-page mt-16"
     >
       <SectionHeading id="experience-title">
@@ -61,7 +62,7 @@ export default function WorkExperience() {
                     aria-expanded={isOpen}
                     aria-controls={detailsId}
                     onClick={() => toggleItem(item.id)}
-                    className="ml-auto inline-flex h-8 shrink-0 items-center gap-1 rounded-full px-2 text-[12px] font-medium leading-none text-muted hover:text-ink"
+                    className="ml-auto inline-flex h-8 shrink-0 items-center gap-1 rounded-full px-2 text-[12px] font-medium leading-none text-muted transition-colors duration-200 hover:bg-subtle hover:text-ink"
                   >
                     {isOpen ? '收起详情' : '展开详情'}
                     <ChevronDown

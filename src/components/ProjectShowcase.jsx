@@ -54,6 +54,7 @@ export default function ProjectShowcase({ onPlay, isPaused = false }) {
       id="work"
       aria-labelledby="work-title"
       aria-roledescription="carousel"
+      data-reveal
       className="mt-[72px] w-full overflow-x-clip"
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
@@ -84,7 +85,7 @@ export default function ProjectShowcase({ onPlay, isPaused = false }) {
               <span aria-hidden="true" className="absolute inset-0 bg-ink/5" />
               <span
                 aria-hidden="true"
-                className="absolute left-1/2 top-1/2 inline-flex size-14 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-canvas/95 text-ink shadow-[0_14px_40px_rgba(25,23,22,0.18)]"
+                className="showcase-play absolute left-1/2 top-1/2 inline-flex size-14 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-canvas/95 text-ink shadow-[0_14px_40px_rgba(25,23,22,0.18)]"
               >
                 <PlayIcon className="size-5 translate-x-[1px]" />
               </span>
@@ -107,7 +108,7 @@ export default function ProjectShowcase({ onPlay, isPaused = false }) {
           type="button"
           onClick={() => setSlide(activeIndex - 1)}
           aria-label="上一个作品"
-          className="inline-flex size-9 items-center justify-center rounded-full border border-line bg-canvas text-ink hover:bg-subtle"
+          className="inline-flex size-10 items-center justify-center rounded-full border border-line bg-canvas text-ink transition-colors duration-200 hover:border-line-strong hover:bg-subtle lg:size-9"
         >
           <ChevronLeft className="size-4" />
         </button>
@@ -120,14 +121,14 @@ export default function ProjectShowcase({ onPlay, isPaused = false }) {
               onClick={() => setSlide(index)}
               aria-label={`切换到${project.title}`}
               aria-current={activeIndex === index ? 'true' : undefined}
-              className="inline-flex h-9 w-6 items-center justify-center"
+              className="group inline-flex h-10 w-7 items-center justify-center lg:h-9 lg:w-6"
             >
               <span
                 aria-hidden="true"
                 className={`block h-1.5 rounded-full transition-[width,background-color] duration-300 ${
                   activeIndex === index
                     ? 'w-6 bg-ink'
-                    : 'w-1.5 bg-line-strong hover:bg-muted'
+                    : 'w-1.5 bg-line-strong group-hover:bg-muted'
                 }`}
               />
             </button>
@@ -138,7 +139,7 @@ export default function ProjectShowcase({ onPlay, isPaused = false }) {
           type="button"
           onClick={() => setSlide(activeIndex + 1)}
           aria-label="下一个作品"
-          className="inline-flex size-9 items-center justify-center rounded-full border border-line bg-canvas text-ink hover:bg-subtle"
+          className="inline-flex size-10 items-center justify-center rounded-full border border-line bg-canvas text-ink transition-colors duration-200 hover:border-line-strong hover:bg-subtle lg:size-9"
         >
           <ChevronRight className="size-4" />
         </button>
@@ -156,7 +157,7 @@ export default function ProjectShowcase({ onPlay, isPaused = false }) {
             }
           }}
           aria-label={isAutoPlaying ? '暂停自动轮播' : '继续自动轮播'}
-          className="inline-flex size-9 items-center justify-center rounded-full border border-line bg-canvas text-ink hover:bg-subtle"
+          className="inline-flex size-10 items-center justify-center rounded-full border border-line bg-canvas text-ink transition-colors duration-200 hover:border-line-strong hover:bg-subtle lg:size-9"
         >
           {isAutoPlaying ? (
             <PauseIcon className="size-4" />

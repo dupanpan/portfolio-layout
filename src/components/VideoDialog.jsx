@@ -48,7 +48,7 @@ export default function VideoDialog({ video, onClose }) {
               type="button"
               onClick={closeDialog}
               aria-label="关闭视频"
-              className="inline-flex size-11 shrink-0 items-center justify-center rounded-full text-ink hover:bg-subtle"
+              className="inline-flex size-11 shrink-0 items-center justify-center rounded-full text-ink transition-colors duration-200 hover:bg-subtle"
             >
               <CloseIcon />
             </button>
@@ -73,7 +73,7 @@ export default function VideoDialog({ video, onClose }) {
                 href={video.externalUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex h-11 items-center gap-1.5 rounded-full bg-button px-5 text-[13px] font-semibold leading-[1.2] text-white"
+                className="button-lift inline-flex h-11 items-center gap-1.5 rounded-full bg-button px-5 text-[13px] font-semibold leading-[1.2] text-white"
               >
                 在飞书打开
                 <ArrowUpRight className="size-4" />

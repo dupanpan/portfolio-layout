@@ -24,7 +24,7 @@ export default function SiteHeader() {
                 key={item.href}
                 href={item.href}
                 aria-label={item.label}
-                className="inline-flex size-11 items-center justify-center rounded-full text-ink"
+                className="inline-flex size-11 items-center justify-center rounded-full text-ink transition-colors duration-200 hover:bg-subtle"
               >
                 <Icon className="size-5" />
               </a>
@@ -33,7 +33,7 @@ export default function SiteHeader() {
 
           <a
             href={header.ctaHref}
-            className="ml-1 inline-flex h-11 items-center justify-center rounded-full bg-button px-5 text-[14px] font-semibold leading-[1.2] text-white"
+            className="button-lift ml-1 inline-flex h-11 items-center justify-center rounded-full bg-button px-5 text-[14px] font-semibold leading-[1.2] text-white"
           >
             {header.ctaLabel}
           </a>
