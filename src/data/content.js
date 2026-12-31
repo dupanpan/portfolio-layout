@@ -27,7 +27,6 @@ export const showcaseProjects = [
   {
     id: 'promotional-video',
     title: '宣传片',
-    placement: 'left',
     poster: './media/posters/promo.jpg',
     video: {
       title: '宣传片',
@@ -40,7 +39,6 @@ export const showcaseProjects = [
   {
     id: 'showreel',
     title: '剪辑作品集',
-    placement: 'center',
     poster: './media/posters/showreel.jpg',
     video: {
       title: '剪辑作品集',
@@ -53,7 +51,6 @@ export const showcaseProjects = [
   {
     id: 'information-flow',
     title: '信息流视频',
-    placement: 'right',
     poster: './media/posters/info-flow.jpg',
     video: {
       title: '信息流视频',
@@ -61,6 +58,16 @@ export const showcaseProjects = [
       poster: './media/posters/info-flow.jpg',
       externalUrl:
         'https://fcnhyeijohqk.feishu.cn/docx/NBUhdUzHaon7W4xV6GZcv6zUnnf#share-KZqHd0nUdo0ekNxT7wVcnDwunSc',
+    },
+  },
+  {
+    id: 'vlog',
+    title: 'Vlog',
+    poster: './media/posters/vlog.jpg',
+    video: {
+      title: 'Vlog',
+      src: './media/video/vlog.mp4',
+      poster: './media/posters/vlog.jpg',
     },
   },
 ]
@@ -101,7 +108,7 @@ export const experience = {
   items: [
     {
       id: 'hanhai',
-      date: '2024/04 — 至今',
+      date: '2024/04 — 2026/10',
       role: '视频剪辑/内容运营',
       company: '杭州瀚海光年科技有限公司',
       badgeTone: 'blue',
@@ -161,39 +168,29 @@ export const caseStudies = {
   heading: 'Selected Works',
   items: [
     {
-      id: 'vlog',
-      category: '视频作品',
-      title: 'Vlog',
-      summary: '独立完成选题策划、视频拍摄与后期剪辑的 Vlog 内容。',
-      feature: true,
-      image: './media/posters/vlog.jpg',
-      imageAlt: 'Vlog 视频封面，出镜人员正在展示电脑设备',
-      imagePosition: 'center',
-      video: {
-        title: 'Vlog',
-        src: './media/video/vlog.mp4',
-        poster: './media/posters/vlog.jpg',
-      },
-    },
-    {
       id: 'douyin-account',
       category: '账号运营 · 抖音',
       title: '杭州第三空间',
       summary: '抖音账号展示：粉丝 1.5 万、获赞 6.6 万。',
-      feature: false,
       image: './media/works/account-douyin-hangzhou-space.jpg',
       imageAlt: '抖音账号“杭州第三空间”的主页截图，显示粉丝 1.5 万、获赞 6.6 万',
-      imagePosition: 'top',
+    },
+    {
+      id: 'douyin-enterprise-account',
+      category: '账号运营 · 抖音企业店',
+      title: '杭州瀚海光年科技有限公司企业店',
+      summary: '抖音企业店账号展示：粉丝 3484、获赞 1.6 万。',
+      image: './media/works/account-douyin-hanhai-enterprise-store.jpg',
+      imageAlt:
+        '抖音账号“杭州瀚海光年科技有限公司企业店”的主页截图，显示粉丝 3484、获赞 1.6 万',
     },
     {
       id: 'xiaohongshu-account',
       category: '账号运营 · 小红书',
       title: '杭州第三空间',
       summary: '小红书账号展示：粉丝 727、获赞与收藏 1.1 万。',
-      feature: false,
       image: './media/works/account-xiaohongshu-hangzhou-space.jpg',
       imageAlt: '小红书账号“杭州第三空间”的主页截图，显示粉丝 727、获赞与收藏 1.1 万',
-      imagePosition: 'top',
     },
   ],
 }
@@ -211,7 +208,6 @@ export const skills = {
 export const education = {
   heading: 'Education',
   school: '杭州职业技术大学',
-  degree: '专科',
   date: '2018/09 — 2020/06',
 }
 

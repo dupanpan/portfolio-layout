@@ -115,8 +115,7 @@
     transition: transform 520ms cubic-bezier(0.22, 1, 0.36, 1);
   }
 
-  .showcase-play,
-  .case-video-play {
+  .showcase-play {
     transition: scale 240ms ease;
   }
 
@@ -166,8 +165,7 @@
     transform: scale(1.018);
   }
 
-  .showcase-card button:hover .showcase-play,
-  .case-video-button:hover .case-video-play {
+  .showcase-card button:hover .showcase-play {
     scale: 1.06;
   }
 }
@@ -197,7 +195,6 @@
   .showcase-card,
   .showcase-card button img,
   .showcase-play,
-  .case-video-play,
   .button-lift {
     transition: none;
   }
@@ -211,8 +208,7 @@
     transform: none;
   }
 
-  .showcase-card button:hover .showcase-play,
-  .case-video-button:hover .case-video-play {
+  .showcase-card button:hover .showcase-play {
     scale: 1;
   }
 }

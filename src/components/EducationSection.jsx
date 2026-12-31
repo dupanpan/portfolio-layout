@@ -16,14 +16,9 @@ export default function EducationSection() {
           {education.date}
         </p>
 
-        <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-          <h3 className="text-[20px] font-semibold leading-[1.5] tracking-[-0.015em] text-ink md:text-[22px]">
-            {education.school}
-          </h3>
-          <span className="text-[15px] font-normal leading-[1.7] text-body md:text-base">
-            {education.degree}
-          </span>
-        </div>
+        <h3 className="text-[20px] font-semibold leading-[1.5] tracking-[-0.015em] text-ink md:text-[22px]">
+          {education.school}
+        </h3>
       </div>
 
       <div className="mt-10 grid grid-cols-1 gap-y-4 md:grid-cols-[140px_minmax(0,1fr)] md:items-start">

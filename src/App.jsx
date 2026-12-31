@@ -33,7 +33,7 @@ export default function App() {
         <AboutSection />
         <SectionDivider />
         <WorkExperience />
-        <CaseStudies onPlay={setActiveVideo} />
+        <CaseStudies />
         <EducationSection />
         <ContactSection />
       </main>

@@ -8,10 +8,14 @@ import {
 } from './Icons'
 
 const AUTOPLAY_INTERVAL = 6000
+const INITIAL_ACTIVE_INDEX = Math.max(
+  0,
+  showcaseProjects.findIndex((project) => project.id === 'showreel'),
+)
 
 export default function ProjectShowcase({ onPlay, isPaused = false }) {
   const count = showcaseProjects.length
-  const [activeIndex, setActiveIndex] = useState(1)
+  const [activeIndex, setActiveIndex] = useState(INITIAL_ACTIVE_INDEX)
   const [isHovered, setIsHovered] = useState(false)
   const [isAutoPlaying, setIsAutoPlaying] = useState(() =>
     typeof window === 'undefined'
