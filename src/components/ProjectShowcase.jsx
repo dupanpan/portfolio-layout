@@ -55,7 +55,7 @@ export default function ProjectShowcase({ onPlay, isPaused = false }) {
       aria-labelledby="work-title"
       aria-roledescription="carousel"
       data-reveal
-      className="mt-[72px] w-full overflow-x-clip"
+      className="mt-14 w-full overflow-x-clip"
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
     >

@@ -29,7 +29,7 @@ export default function WorkExperience() {
       id="experience"
       aria-labelledby="experience-title"
       data-reveal
-      className="container-page mt-16"
+      className="container-page mt-12"
     >
       <SectionHeading id="experience-title">
         {experience.heading}

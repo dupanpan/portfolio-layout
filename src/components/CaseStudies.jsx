@@ -8,7 +8,7 @@ export default function CaseStudies({ onPlay }) {
       id="case-studies"
       aria-labelledby="case-studies-title"
       data-reveal
-      className="container-page mt-[144px]"
+      className="container-page mt-28"
     >
       <SectionHeading id="case-studies-title">
         {caseStudies.heading}

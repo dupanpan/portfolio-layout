@@ -7,7 +7,7 @@ export default function ContactSection() {
       id="contact"
       aria-labelledby="contact-title"
       data-reveal
-      className="container-page mt-[144px]"
+      className="container-page mt-28"
     >
       <SectionHeading id="contact-title">{contact.heading}</SectionHeading>
 
